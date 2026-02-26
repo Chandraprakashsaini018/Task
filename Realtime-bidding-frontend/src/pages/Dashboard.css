@@ -1,0 +1,45 @@
+.dashboard {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f2f2f2;
+}
+
+.auction-card {
+  background: white;
+  padding: 30px;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.bid-info {
+  margin-bottom: 20px;
+}
+
+.bid-info h3 {
+  color: green;
+}
+
+.bid-input {
+  display: flex;
+  gap: 10px;
+}
+
+.bid-input input {
+  flex: 1;
+  padding: 10px;
+}
+
+.bid-input button {
+  padding: 10px 20px;
+  background: #007bff;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.bid-input button:hover {
+  background: #0056b3;
+}

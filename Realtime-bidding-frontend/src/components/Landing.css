@@ -1,0 +1,28 @@
+.landing {
+  height: 90vh;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.landing h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.landing button {
+  padding: 12px 30px;
+  font-size: 16px;
+  background-color: #ff9800;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.landing button:hover {
+  background-color: #e68900;
+}
